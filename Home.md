@@ -33,7 +33,22 @@ Apply same procedure ("Install components") for the file Components.pas in src d
 
 ## Compiling from IDE
 
+Create dcu directory in Drago directory:
 
+>Drago
 
-Compiling from command line
+>+-- 3rd
+
+>+-- dcu
+
+>+-- ...
+
+Launch compilation from Project and Build menu 
+
+## Compiling from command line
+
+Check Bpl directory (-U) in drago-release.cfg
+
+Launch Build-Release.bat
+
 
