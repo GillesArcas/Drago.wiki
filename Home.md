@@ -31,7 +31,7 @@ Start Delphi and install BomeOneInstance and FloatSpinEdit with the standard pro
 * keep package as dclusr.dpk and press Ok
 * repeat with FloatSpinEdit
 
-## Install Drago components
+## Installing Drago components
 
 Apply same procedure ("Install components") for the file Components.pas in src directory.
 
@@ -52,4 +52,10 @@ Check Bpl directory (-U) in Drago.cfg
 
 Launch Build-Release.bat
 
+## Runtime
 
+Make sure all directories from repositories are available (Languages, Stones, Textures).
+
+Copy the content of the Runtime directory (dll, help files, ...) in Drago root directory (alongside executable).
+
+Launch Drago, enjoy.
