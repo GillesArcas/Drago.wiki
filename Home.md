@@ -1,6 +1,10 @@
 Welcome to the Drago wiki!
 
-# Compiling Drago
+# Setting up the development environment and compiling Drago
+
+## Write permissions and administrator mode
+
+Depending on your configuration, you might face write permission problems when installing or using the development environment. In that case, either install Delphi7 in a place with full permissions, or install and launch Delphi in administrator mode. 
 
 ## Installing Delphi 7
 
@@ -35,19 +39,16 @@ Apply same procedure ("Install components") for the file Components.pas in src d
 
 Create dcu directory in Drago directory:
 
->Drago
-
->+-- 3rd
-
->+-- dcu
-
->+-- ...
+    Drago
+    +-- 3rd
+    +-- dcu
+    +-- ...
 
 Launch compilation from Project and Build menu 
 
 ## Compiling from command line
 
-Check Bpl directory (-U) in drago-release.cfg
+Check Bpl directory (-U) in Drago.cfg
 
 Launch Build-Release.bat
 
