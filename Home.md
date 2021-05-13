@@ -9,7 +9,8 @@ Depending on your configuration, you might face write permission problems when i
 ## Installing Delphi 7
 
 A free version of Delphi 7 Personal Edition can be downloaded at
-<https://delphi.developpez.com/telecharger-gratuit/delphi7-perso/>. This is a French version of the IDE. The link gives also the credentials and the walk through for installing. 
+<https://delphi.developpez.com/telecharger-gratuit/delphi7-perso/>. The link gives also the credentials and the walk through for installing.
+This is a French version of the IDE. To have the IDE in English, rename or remove the FR files in Bin directory. 
 
 ## Installing third part components
 
